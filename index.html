@@ -23,50 +23,76 @@
             <pre>Name: Rasmus "Pez" Wejlgaard
 Role: Senior Platform Engineer
 
+I build the paved roads and tooling that product teams use to get from code to
+production: Kubernetes operators in Go, Istio extensions in Rust, and the GitOps
+and CI/CD around them. AWS, Google Cloud and Azure.
+
 Experience:
 -----------
 Senior Cloud Platform Engineer @ Capital on Tap
-London, UK | Feb 2026 - Current
-  - TBD
+London, UK | Mar 2026 - Current
+  - Wrote an Istio WASM plugin in Rust for service authentication. External
+    providers now connect with OIDC instead of legacy x-api-key headers, and each
+    service can allowlist the SPIFFE IDs allowed to call it
+  - Led the move from Azure DevOps to GitHub: about 1,000 repositories across 50 teams
+  - Migrated Azure Cache for Redis to Azure Managed Redis
+  - Built an OpenBao proof of concept to replace secrets and config in Octopus
+    Deploy, with services getting their secrets through the External Secrets Operator
 
-Senior Platform Engineer (Contract) @ Expedia Group
-London, UK | Oct 2022 - Feb 2026
-  - Managing Expedia's massive cloud infrastructure footprint
-  - Operating a 3-digit amount of Kubernetes clusters
-  - Maintaining operational excellence and cluster reliability
+Senior Platform Engineer @ Expedia Group
+London, UK | Oct 2022 - Mar 2026
+  - Shared Kubernetes platform of about 500 clusters on AWS running about 3,000
+    services, with the platform team split across three locations
+  - Built Overwhelm with the platform team: a Go operator that lets a team describe
+    its service in one manifest (Helm, Argo CD, ConfigMaps, secrets). It became the
+    paved road for 250+ product teams
+  - Designed its rollback: the operator snapshots every resource it owns and
+    reverts all of them if the service fails to reconcile within a set time
+  - Started as a contract, converted to permanent
 
 Senior Platform Engineer @ GoHenry
 London, UK | Mar 2021 - Oct 2022
-  - Shared responsibility for cloud infrastructure with lead engineer
-  - Managed Kubernetes operations hosting 800 microservices across 4 clusters
-  - Led zero-downtime migration from NGINX-ingress to Istio servicemesh
-  - Consolidated 8 clusters down to 4 (US & UK) with zero downtime
+  - Shared ownership of the cloud infrastructure with the platform team's lead engineer
+  - Kubernetes on Google Cloud hosting 800 microservices
+  - Led zero-downtime migration from NGINX ingress to the Istio service mesh
+  - Consolidated 8 clusters down to 4 (US &amp; UK) along the way
 
-Site Reliable Engineer @ 10X
+Site Reliability Engineer @ 10x Banking
 London, UK | Sep 2019 - Mar 2021
-  - Maintained operational excellence for Bank-as-a-Service tier 1 clients
-  - Worked with Kubernetes, Prometheus/Grafana, Splunk, Helm, Terraform, Concourse CI
-  - Handled severity 1/2 incidents with focus on efficiency and speed
-  - On-call shifts using Alertmanager and PagerDuty
+  - Bank-as-a-service platform for tier 1 banks
+  - Ran client Kubernetes environments with Helm, Terraform, Concourse CI and
+    Prometheus/Grafana
 
 Software Delivery Engineer @ Widex
-Lynge, DK | Oct 2018 - Sep 2019
-  - Maintained build pipelines for iOS, Android, and Windows-Desktop
-  - Automated provisioning of build server farm
-  - Created Prometheus exporter for Jenkins data using Golang
-  - Automated git and Jira tasks for developer productivity
+Lynge, DK | Oct 2018 - Apr 2019
+  - Maintained build pipelines for iOS, Android and Windows desktop
+  - Automated provisioning of the build server farm
+  - Wrote a Go exporter that put Jenkins build data into Prometheus
 
 Cloud Platform Engineer @ KMD
 Ballerup, DK | Dec 2015 - Sep 2018
-  - Started as trainee Java developer, moved to platform team
-  - Maintained "PaaS Engine" - internal cloud provider for EC2/Compute instances
-  - Used Python and Saltstack for automation and server provisioning
+  - One of two engineers on the "PaaS Engine", an internal cloud provider giving
+    internal projects compute instances from our bare-metal datacentre
+  - Built in Python and SaltStack
   - Project bought by IBM Cloud
+
+Education:
+----------
+Bachelor in Computer Science @ TEC
+Copenhagen, DK | 2013 - 2018
 
 Skills:
 -------
-- Programming Languages: Python, GO, Rust, x86 Assembly
-- Technologies: AWS, GCP, Linux, Docker, Istio, Kubernetes, Ansible
+- Programming Languages: Go, Rust, Python, TypeScript, Java, Bash
+- Technologies: Kubernetes, Helm, Argo CD, FluxCD, Istio, Terraform,
+  AWS, Google Cloud, Azure, GitHub, CI/CD
+
+Side project:
+-------------
+Updawg - a Linux patch-management service: an agent that enrols hosts and reports
+installed packages and available updates, a server, and a web portal. Written in Rust.
+  - Open-source agent: <a target="_blank" href="https://github.com/Pez-Solutions/updawg-agent">github.com/Pez-Solutions/updawg-agent</a>
+  - Protocol crate: <a target="_blank" href="https://crates.io/crates/updawg-protocol">crates.io/crates/updawg-protocol</a>
 
 Link to my CV: <a href="/cv.pdf">cv.pdf</a>
 
